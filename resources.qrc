@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/loading_splash.png</file>
+    </qresource>
+</RCC>

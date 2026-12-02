@@ -1,0 +1,11 @@
+*.o
+moc_*.cpp
+moc_predefs.h
+qrc_*.cpp
+Makefile
+.qmake.stash
+FlappyBird.app/
+build*/
+CMakeLists.txt.user*
+*.pro.user*
+.DS_Store
